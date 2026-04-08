@@ -113,7 +113,7 @@ export default function HomePage() {
         WhatsApp
       </a>
 
-      <footer className="border-t py-6 text-center text-sm">© {new Date().getFullYear()} VivantPro</footer>
+      <footer className="border-t py-6 text-center text-sm">© {new Date().getFullYear()} VivantPro MJB Co.. Ltd</footer>
     </div>
   );
 }
