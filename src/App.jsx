@@ -60,7 +60,7 @@ export default function HomePage() {
         <p className="mx-auto mb-6 max-w-2xl text-lg text-gray-600 md:text-xl dark:text-gray-300">
           Empowering you with practical skills for real-world success.
         </p>
-        <Button className="rounded-2xl px-6 py-3 text-lg shadow">Get Started</Button>
+        <Button className="rounded-2xl px-6 py-3 text-lg shadow hover:bg-green-200">Get Started</Button>
       </section>
 
       {/* Services */}
